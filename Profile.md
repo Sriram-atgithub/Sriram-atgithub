@@ -63,7 +63,7 @@ mZOYA is a multi-sided marketplace platform connecting households with service p
 
 ### Public GitHub Repositories
 
-1. **Space Kidz India Platform** — [`Sriram-atgithub/Space-Kidz-India`](https://github.com/Sriram-atgithub/Space-Kidz-India) · [Live Site](https://spacekidzindia.com)  
+1. **Space Kidz India Platform** — [`Sriram-atgithub/Space-Kidz-India`](https://github.com/Sriram-atgithub/Space-Kidz-India) · [Live Site](https://spacekidzindia.in)  
    - **Focus:** Official web platform with event/workshop registration APIs, admin dashboard endpoints, and an integrated `space-gpt` AI endpoint.  
    - **Stack:** Next.js 16, React 19, TypeScript, Neon Serverless Postgres, Vercel AI SDK, Google Generative AI, Tailwind CSS.
 
