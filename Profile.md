@@ -1,31 +1,131 @@
-# 💫 About Me:
-👨‍💻 I'm working as a Technical Product Manager at Space Kidz India<br>💻Certified AI Expert - QpiAI and IISc, Bangalore specialized in Data Science<br>
+# Sriram Ramakrishnan — Engineering & Technical Profile
 
+**Co-Founder & CTO at mZOYA | AI Engineer | Technical Product Builder**
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/SriramAIexpert) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/its_sriramhere) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sriram-aiexpert) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@sriramramakrishnan.aiexpert) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Sriram1618) 
-
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Sriram-atgithub&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Sriram-atgithub&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Sriram-atgithub&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Sriram-atgithub&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Sriram-atgithub&limit=5&theme=dark&combine_all_yearly_contributions=true)
+> [← Back to GitHub Profile README](./README.md)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Sriram-atgithub&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/https://www.paypal.me/atSriramRamakrishnan) 
+## 1. Professional Summary
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I am a technology entrepreneur and engineer working at the intersection of artificial intelligence, software engineering, data science, and emerging technologies. My work focuses on taking complex technical requirements from architecture to deployable products—spanning AI-powered applications, production backend infrastructure, full-stack web systems, and data engineering pipelines.
+
+With an academic foundation in **Physics** (Loyola College) and **Data Science** (M.Sc., University 3rd Rank, Periyar University), alongside specialized AI training from **IISc Bangalore**, **QpiAI**, **NVIDIA**, **IBM**, and **DeepLearning.AI**, I bridge scientific modeling with practical product engineering.
+
+---
+
+## 2. Current Product & Engineering Work: mZOYA
+
+**Status:** Active Development *(Ongoing Engineering Project)*  
+**Role:** Co-Founder & CTO — Technical Product Architecture & Engineering  
+**Domain:** Consumer Internet & Household Services Marketplace
+
+### Platform Scope
+mZOYA is a multi-sided marketplace platform connecting households with service professionals. The engineering scope encompasses:
+- **Customer-facing applications** for service discovery, scheduling, and booking management.
+- **Worker-facing applications** for identity verification, job allocation, and earnings tracking.
+- **Administrative and operational systems** for platform oversight, dispatch, and settlement workflows.
+- **Core marketplace workflows:** service discovery, booking lifecycle management, worker identity & verification, booking allocation, payment collection, and worker earnings settlement.
+
+---
+
+## 3. Technical Expertise
+
+### Core Engineering & Product Stack
+- **Programming Languages:** Python, C++, TypeScript, JavaScript, SQL
+- **Frameworks & Web:** React, Next.js, Node.js, FastAPI, Streamlit, Tailwind CSS
+- **Databases & ORM:** PostgreSQL, SQLite, Prisma ORM, Supabase
+- **Cloud, Containers & DevOps:** Docker, Kubernetes, GitHub Actions, Vercel, Hostinger, CI/CD, MLOps
+
+### AI, Machine Learning & Data Science
+- **AI Engineering:** Generative AI, LLM Engineering, Agentic AI, RAG Systems, Computer Vision, Natural Language Processing, AI Automation
+- **AI Platforms:** Google Gemini, Anthropic API, NVIDIA AI, IBM AI Tools
+- **Data Science & Analytics:** Machine Learning, Deep Learning, Pandas, NumPy, Scikit-learn, Statistical Analysis, Data Visualization, Business Intelligence
+
+### Scientific & Domain Computing
+- Orbital Mechanics, Rocket Telemetry, Aerospace Simulation, Physics Modelling, Software Defined Radio (SDR)
+
+---
+
+## 4. Professional Experience
+
+- **mZOYA** — *Co-Founder & CTO* *(Current)*  
+  Leading product architecture, backend/API design, relational database engineering, application security, and container infrastructure for a household services marketplace.
+- **Glogonx.fund** - Cheif Technical Advisor, Freelance.
+- **Lead - Technology and AI Unit** - Mission Shakthisat by Space Kidz India.
+- **Space Kidz India**  
+  Worked across AI engineering, aerospace/space-tech software, STEM education technology, and full-stack product development.
+
+
+---
+
+## 5. Selected Projects
+
+### Public GitHub Repositories
+
+1. **Space Kidz India Platform** — [`Sriram-atgithub/Space-Kidz-India`](https://github.com/Sriram-atgithub/Space-Kidz-India) · [Live Site](https://spacekidzindia.com)  
+   - **Focus:** Official web platform with event/workshop registration APIs, admin dashboard endpoints, and an integrated `space-gpt` AI endpoint.  
+   - **Stack:** Next.js 16, React 19, TypeScript, Neon Serverless Postgres, Vercel AI SDK, Google Generative AI, Tailwind CSS.
+
+2. **ShakthiSAT** — [`Sriram-atgithub/ShakthiSAT`](https://github.com/Sriram-atgithub/ShakthiSAT) · [Live Site](https://www.shakthisat.org/) | [Live Site](https://www.shakthisat.com/)  
+   - **Focus:** Web platform for the ShakthiSAT initiative empowering girls in space technology, featuring interactive 3D visuals and mission views.  
+   - **Stack:** Next.js 16, React 19, TypeScript, Three.js, React Three Fiber, Framer Motion, Tailwind CSS.
+
+3. **Earth Whisper Simulator** — [`Sriram-atgithub/earth-whisper-simulator`](https://github.com/Sriram-atgithub/earth-whisper-simulator) · [Live Demo](https://earth-whisper-simulator.vercel.app)  
+   - **Focus:** Interactive 3D Earth and data-layer visualization simulator with regional inspection cards and control panels.  
+   - **Stack:** React, TypeScript, Three.js, React Three Fiber, Recharts, TanStack Query, Tailwind CSS, Vite.
+
+4. **AI Resume Analyzer** — [`Sriram-atgithub/Resume-Analyser-using-GEMINI-VISION-PRO`](https://github.com/Sriram-atgithub/Resume-Analyser-using-GEMINI-VISION-PRO)  
+   - **Focus:** Converts uploaded PDF resumes into images and uses Gemini Vision Pro to evaluate alignment, strengths, and skill gaps against a job description.  
+   - **Stack:** Python, Streamlit, Google Generative AI, `pdf2image`, Pillow, PyPDF2.
+
+5. **EV Performance Monitoring Dashboard** — [`Sriram-atgithub/Electric-car-performance-monitoring-dashboard`](https://github.com/Sriram-atgithub/Electric-car-performance-monitoring-dashboard)  
+   - **Focus:** Consolidated electric vehicle performance analytics dashboard and technical report.  
+   - **Stack:** Power BI, Python, Excel.
+
+6. **Self-Hosting AI Workflow Guide** — [`Sriram-atgithub/nn8-starter-guide`](https://github.com/Sriram-atgithub/nn8-starter-guide)  
+   - **Focus:** Technical guide for self-hosting n8n AI automation workflows and full-stack AI web apps using open-source tooling.  
+   - **Stack:** n8n, Markdown documentation.
+
+### Specialized & Private Engineering Builds
+*The following systems are part of my broader engineering work and are currently maintained in private or organizational environments rather than public personal repositories:*
+- **iSDR:** AI-powered Software Defined Radio ground station platform.
+- **Rocket Telemetry Agent:** Real-time rocket telemetry analysis and AI-assisted engineering workflows.
+- **LEO CubeSat Orbital Simulator:** Orbital simulation modeling ADCS, eclipse cycles, and spacecraft power budgets.
+- **SKI AI Platform:** Full-stack AI SaaS application with authentication and role-based access control.
+- **Three.js Flight Simulator:** Interactive 3D aerospace visualization and simulation.
+
+---
+
+## 6. Education
+
+- **M.Sc. Data Science** — Periyar University *(University 3rd Rank)*
+- **B.Sc. Physics** — Loyola College
+
+---
+
+## 7. Certifications & Technical Training
+
+- **Certified AI Expert** — IISc Bangalore & QpiAI
+- **AI & Data Science Credentials** — NVIDIA
+- **Technical Training & Credentials** — IBM, DeepLearning.AI
+- **Technical Product Management** - Project Management Institute 
+
+---
+
+## 8. Areas of Interest
+
+- Production multi-sided marketplace systems & transactional integrity
+- Agentic AI systems, structured tool-use, and domain-specific RAG architectures
+- Cloud-native infrastructure, Kubernetes security, and resilient CI/CD
+- Aerospace simulation, telemetry analytics, and scientific computing
+
+---
+
+## 9. Connect
+
+- **GitHub:** [github.com/Sriram-atgithub](https://github.com/Sriram-atgithub)
+- **LinkedIn:** [linkedin.com/in/sriram-aiexpert](https://linkedin.com/in/sriram-governs)
+- **X:** [x.com/Sriram1618](https://x.com/Sriram1618)
+- **Medium:** [medium.com/@sriramramakrishnan.aiexpert](https://medium.com/@sriramramakrishnan.aiexpert)
+- **Kaggle:** [kaggle.com/sriram1618](https://www.kaggle.com/sriram1618)
